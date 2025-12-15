@@ -1,0 +1,80 @@
+/* ================================
+   SEÇÃO FORMAÇÃO & EXPERIÊNCIAS
+================================ */
+.section-experiencia {
+  max-width: 1100px;
+  margin: 80px auto;
+  padding: 0 40px;
+}
+
+/* Título */
+.section-experiencia h2 {
+  font-size: 2.3rem;
+  color: #222;
+  margin-bottom: 25px;
+  position: relative;
+  text-align: center;
+}
+
+.section-experiencia h2::after {
+  content: "";
+  width: 70px;
+  height: 4px;
+  background: #007bff;
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 4px;
+}
+
+/* “Tabela” moderna */
+.table-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.table-row {
+  display: grid;
+  grid-template-columns: 1fr 2fr 2fr;
+  background: #fff;
+  padding: 18px 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.table-row:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 16px rgba(0,0,0,0.12);
+}
+
+/* Cabeçalho */
+.table-header {
+  background: #007bff;
+  color: #fff;
+  font-weight: bold;
+}
+
+/* Texto */
+.table-row span {
+  font-size: 1rem;
+  color: #333;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .table-row {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 8px;
+  }
+
+  .table-header {
+    display: none;
+  }
+
+  .section-experiencia {
+    padding: 0 20px;
+  }
+}

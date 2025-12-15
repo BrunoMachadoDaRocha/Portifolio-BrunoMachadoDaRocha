@@ -1,0 +1,136 @@
+/* ================================
+   RESET
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #cccccc6a;
+}
+
+/* ================================
+   HEADER
+================================ */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #f7f7f7;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+/* Logo */
+#logo {
+  width: 60px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+#logo:hover {
+  transform: scale(1.05);
+}
+
+/* ================================
+   LINKS DESKTOP
+================================ */
+#links {
+  display: flex;
+  gap: 30px;
+}
+
+#links a {
+  text-decoration: none;
+  color: #333;
+  font-size: 15px;
+  font-weight: 500;
+  transition: color 0.2s, transform 0.2s;
+}
+
+#links a:hover {
+  color: #007bff;
+  transform: translateY(-2px);
+}
+
+/* ================================
+   MENU HAMBURGER
+================================ */
+.hamburger {
+  width: 30px;
+  height: 22px;
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.hamburger span {
+  display: block;
+  height: 4px;
+  background: #333;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+/* Animação ao abrir */
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(6px, 5px);
+}
+
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* ================================
+   MENU MOBILE
+================================ */
+.mobile-menu {
+  position: fixed;
+  top: 75px;
+  right: -100%;
+  width: 220px;
+  padding: 20px;
+  background: #fff;
+  box-shadow: -2px 0 10px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  transition: right 0.3s ease;
+}
+
+.mobile-menu a {
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.mobile-menu.active {
+  right: 0;
+}
+
+/* ================================
+   RESPONSIVIDADE
+================================ */
+@media (max-width: 768px) {
+  #links {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+}

@@ -1,0 +1,56 @@
+/* Estilo global para TODOS os h2 */
+h2 {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* CONHECIMENTOS (Mesmo padrão do main e experiencias) */
+.conhecimentos-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  width: 80%;
+  margin: 80px auto;
+  padding: 30px;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.conhecimentos-container img {
+  width: 200px;
+  border-radius: 10px;
+}
+
+.conhecimentos-text {
+  max-width: 600px;
+}
+
+.conhecimentos-text p {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.conhecimentos-text ul {
+  padding-left: 20px;
+  font-size: 18px;
+}
+
+.conhecimentos-text ul li {
+  margin-bottom: 8px;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .conhecimentos-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .conhecimentos-container img {
+    width: 150px;
+  }
+}
